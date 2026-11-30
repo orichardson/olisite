@@ -2,7 +2,7 @@
 # badge: Invited Talk
 date: 2023-11-29
 title:  Probabilistic (In)consistency as a Basis for Learning and Inference
-venue: University of Tenessee CS Dept
+venue: University of Tennessee CS Dept
 labels:
     - { type: "invtalk", text: "Invited Talk" }
 links:

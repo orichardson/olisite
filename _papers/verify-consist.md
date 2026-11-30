@@ -1,10 +1,10 @@
 ---
 # title: How to Verify Consistency of Probabilistic Claims
 title: How to Verify Probabilistic Consistency of Predictive Models
-type: preprint
-month: August
-year: 2026
-conf: preprint
+type: conference
+month: January
+year: 2027
+conf: Innovations in Theoretical Computer Science (ITCS)
 arxiv: https://arxiv.org/abs/2608.11181
 # authors: Yoshua Bengio, Shafi Goldwasser, Orr Paradise, Oliver Richardson
 authors: Orr Paradise, Oliver Richardson, Yoshua Bengio, Shafi Goldwasser
